@@ -1,0 +1,17 @@
+body{
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(#0f1015, #1b2030);
+    color: #fff;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    
+}
