@@ -1,3 +1,9 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body{
     margin: 0;
     padding: 0;
@@ -7,6 +13,37 @@ body{
     justify-content: space-between;
     background: linear-gradient(#0f1015, #1b2030);
     color: #fff;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 8%;
+    background-color: rgba(16, 17, 27, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+header h1{
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.menu ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu a{
+    color: #cecfd6;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover{
+    color: #8B9AFF;
 }
 
 nav{
